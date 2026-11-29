@@ -1,5 +1,3 @@
-# WCAG‐Audit Rijksmuseum
-
 Ik heb de website van het [Rijksmuseum](https://www.rijksmuseum.nl/nl/collectie/node/Huisdieren--088dfe59c384475cabac1dbf033d8112) gekozen en de pagina ‘Huisdieren’ getest. Op deze pagina kunnen bezoekers verschillende kunstwerken ontdekken waarop huisdieren zijn afgebeeld.
 
 Omdat de website veel gebruikmaakt van afbeeldingen en visuele elementen, vond ik het interessant om te onderzoeken hoe toegankelijk deze pagina is voor mensen met een visuele beperking.
